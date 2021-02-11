@@ -2,7 +2,7 @@
 
 ## Objective
 
-Angelina Dataset (see "links" section) consists of 240 labeled images with Braille text (colored, 96 dpi, usually 1024x1344 or 1024x1376 pixels), divided into a train set (212 pictures) and a validation set (28 pictures). Braille text is written in a 6-dot code, each letter is formed by 1 to 6 raized dots located in a 2*3 cell. An image may contain recto as well as verso dots; only recto dots should be detected.
+Angelina Dataset (see "links" section) consists of 240 labeled images with Braille text (colored, 96 dpi, usually 1024x1344 or 1024x1376 pixels), divided into a train set (212 pictures) and a validation set (28 pictures). Braille text is written in a 6-dot code, each letter is formed by 1 to 6 raized dots located in a 2*3 cell. A label corresponds to a single character; the character location is defined by two points (its upper left and lower right corners). An image may contain recto as well as verso dots; only recto dots should be detected.
 
 |    Double-sided Braille book    |    Single-sided Braille writing    |
 | --- | --- |
