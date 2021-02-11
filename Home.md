@@ -2,7 +2,7 @@
 
 ## Problem
 
-Angelina Dataset (see "links" section) consists of 240 labeled images with Braille text, divided into a train set (212 pictures) and validation set (28 pictures). Braille text is written in a 6-dot code, each letter is formed by 1 to 6 raized dots located in a 2*3 cell. An image may contain recto as well as verso dots; only recto dots should be detected.
+Angelina Dataset (see "links" section) consists of 240 labeled images with Braille text, divided into a train set (212 pictures) and a validation set (28 pictures). Braille text is written in a 6-dot code, each letter is formed by 1 to 6 raized dots located in a 2*3 cell. An image may contain recto as well as verso dots; only recto dots should be detected.
 
 |    Double-sided Braille book    |    Single-sided Braille writing    |
 | --- | --- |
@@ -10,7 +10,7 @@ Angelina Dataset (see "links" section) consists of 240 labeled images with Brail
 
 The primary goal is to build a detector that recognizes Braille characters on validation images with high accuracy (in accordance with the IoU loss), presumably using the training dataset.
 
-The next goal, which I will aim only if I succeed in the first one, is to add more images to the Angelina Dataset which contain Braille characters not only from books and Braille paper sheets, but also those from Braille plates and other devices such as Braille Contraction cards used by students.
+The next goal, which I will aim only if I succeed in the first one, is to add more images to the Angelina Dataset which contain Braille characters not only from books and Braille paper sheets but also those from Braille plates and other materials such as Braille Contraction cards used by students.
 
 ## Links
 - [Angelina Braille Reader, the state-of-the-art Braille OCR system | GitHub](https://github.com/IlyaOvodov/AngelinaReader)
