@@ -12,7 +12,10 @@ The primary goal is to build a detector that recognizes Braille characters on va
 
 The next goal, which I will aim only if I succeed in the first one, is to add more images to the Angelina Dataset which contain Braille characters not only from books and Braille paper sheets but also those from Braille plates and other materials such as Braille Contraction cards used by students; then build a new detection system that will perform well on the new data, too.
 
+In addition, I plan to combine the dataset with unlabeled images that I will shoot at home, in the Library for the Blind, Rehabilitation Center For The Blind, etc., in order to improve the detection performance using semi-supervised learning (e.g. semi-supervised data mining).
+
 ## Links
+### Braille OCR
 - [Angelina Braille Reader, the state-of-the-art Braille OCR system | GitHub](https://github.com/IlyaOvodov/AngelinaReader)
 - [Angelina Dataset | GitHub](https://github.com/IlyaOvodov/AngelinaDataset)
 - [DataSet of Braille Images mod. Ilya Ovodov | GitHub](https://github.com/IlyaOvodov/DSBI)
@@ -21,7 +24,10 @@ The next goal, which I will aim only if I succeed in the first one, is to add mo
 - [Braille OCR system | GitHub](https://github.com/sudarshansunder/Braille-OCR)
 - [Braille Character Dataset | Kaggle](https://www.kaggle.com/shanks0465/braille-character-dataset)
 - [Braille Classifier (Keras) | Kaggle](https://www.kaggle.com/kwisatzhaderach/braille-classifier-keras/)
+- [Braille tiles recognition (R-CNN, PyTorch) | GitHub + Jupyter Notebook Viewer](https://nbviewer.jupyter.org/github/braille-systems/tiles-recognition/blob/rcnn/rcnn/rcnn.ipynb)
 - [Optical Braille recognition | Wikipedia](https://en.wikipedia.org/wiki/Optical_braille_recognition)
+### Semi-Supervised Learning
+- [Awesome SSL resources | GitHub](https://github.com/yassouali/awesome-semi-supervised-learning)
 ## Papers
 ### Braille OCR
 - [Optical Braille Recognition Using Object Detection
@@ -32,6 +38,10 @@ CNN | Ilya G. Ovodov | ArXiV, 2020](https://arxiv.org/abs/2012.12412)
 - [Software algorithm prototype tor optical recognition of embossed Braille | L. Wong et al | ResearchGate, 2004](https://www.researchgate.net/publication/4090301_Software_algorithm_prototype_tor_optical_recognition_of_embossed_Braille)
 - [A BRAILLE O.C.R. FOR BLIND PEOPLE | X. F. Hermida et al | SemanticScholar, 2003](https://www.semanticscholar.org/paper/A-BRAILLE-O.C.R.-FOR-BLIND-PEOPLE-Hermida-Rodr%C3%ADguez/b8883866d373f50cb88e3b6311e68a900cc6e1ae)
 - [A Braille O.C.R. for Blind People | X. F. Hermida et al | ResearchGate, 1996 ](https://www.researchgate.net/publication/233905775_A_Braille_OCR_for_Blind_People)
+### Semi-Supervised Learning
+- [List of papers on SSL for object detection (part of Awesome SSL) | GitHub, updated in 2021](https://github.com/yassouali/awesome-semi-supervised-learning#object-detection)
+- [Consistency-based Semi-supervised Learning for Object detection | Jisoo Jeong et al | NeurIPS proceedings, 2019 ](https://papers.nips.cc/paper/2019/hash/d0f4dae80c3d0277922f8371d5827292-Abstract.html)
+- [Watch and Learn: Semi-Supervised Learning of Object Detectors from Videos | Ishan Misra et al | ArXiV, 2015](https://arxiv.org/abs/1505.05769)
 ### Miscellaneous
 - [Object Detection with Deep Learning: A Review | Zhong-Qiu Zhao et al | ArXiV, 2018](https://arxiv.org/abs/1807.05511)
 
