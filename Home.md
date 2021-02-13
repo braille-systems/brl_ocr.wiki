@@ -20,16 +20,16 @@ In addition, I plan to combine the dataset with unlabeled images that I will sho
 Raw input images are on the left and corresponding results (produced by AngelinaReader software) are on the right. <br>
 There are few mistakes but in general the result reflects the true mapping.
 
-<img alt="p42" src="https://user-images.githubusercontent.com/23435506/107842698-34ba8500-6dd6-11eb-9c27-298b839b0130.JPG" width=400>  <img alt="p42 marked" src="https://user-images.githubusercontent.com/23435506/107842829-3769aa00-6dd7-11eb-98c6-58a88f438d2a.jpg" width=400><br>
-<img alt="p44" src="https://user-images.githubusercontent.com/23435506/107842699-34ba8500-6dd6-11eb-91ab-77429dcf4b26.JPG" width=400>  <img alt="p44 marked" src="https://user-images.githubusercontent.com/23435506/107842830-38024080-6dd7-11eb-88ae-2516f1102f06.jpg" width=400><br>
-<img alt="p46" src="https://user-images.githubusercontent.com/23435506/107842700-35531b80-6dd6-11eb-877e-e7b905a13ca9.JPG" width=400>  <img alt="p46 marked" src="https://user-images.githubusercontent.com/23435506/107842831-389ad700-6dd7-11eb-9e9b-da93d434dacd.jpg" width=400><br>
-<img alt="p48" src="https://user-images.githubusercontent.com/23435506/107842686-2ec4a400-6dd6-11eb-8382-9eee38b467ff.JPG" width=400>  <img alt="p48 marked" src="https://user-images.githubusercontent.com/23435506/107842832-389ad700-6dd7-11eb-8d9d-eb9c5d31692d.jpg" width=400><br>
-<img alt="p50" src="https://user-images.githubusercontent.com/23435506/107842690-32582b00-6dd6-11eb-8f1f-9c9611269581.JPG" width=400>  <img alt="p50 marked" src="https://user-images.githubusercontent.com/23435506/107842833-389ad700-6dd7-11eb-8dd7-bf06ea3bc42c.jpg" width=400><br>
-<img alt="p51" src="https://user-images.githubusercontent.com/23435506/107842691-32f0c180-6dd6-11eb-9d67-fb32b54222d7.JPG" width=400>  <img alt="p51 marked" src="https://user-images.githubusercontent.com/23435506/107842834-39336d80-6dd7-11eb-92d9-856e5a7ea01c.jpg" width=400><br>
-<img alt="p52" src="https://user-images.githubusercontent.com/23435506/107842693-32f0c180-6dd6-11eb-91c2-854a9017bf4e.JPG" width=400>  <img alt="p52 marked" src="https://user-images.githubusercontent.com/23435506/107842835-39336d80-6dd7-11eb-9836-47a7529ddb50.jpg" width=400><br>
-<img alt="p53" src="https://user-images.githubusercontent.com/23435506/107842694-33895800-6dd6-11eb-8555-696435cd1844.JPG" width=400>  <img alt="p53marked" src="https://user-images.githubusercontent.com/23435506/107842836-39336d80-6dd7-11eb-9aaa-9809409c44e4.jpg" width=400><br>
-<img alt="p54" src="https://user-images.githubusercontent.com/23435506/107842695-3421ee80-6dd6-11eb-9094-6c9a553ce7d8.JPG" width=400>  <img alt="p54 marked" src="https://user-images.githubusercontent.com/23435506/107842837-39cc0400-6dd7-11eb-92b4-5ba0e11079aa.jpg" width=400><br>
-<img alt="p55" src="https://user-images.githubusercontent.com/23435506/107842696-3421ee80-6dd6-11eb-90c4-e44af3ecfc07.JPG" width=400>  <img alt="p55 marked" src="https://user-images.githubusercontent.com/23435506/107842839-39cc0400-6dd7-11eb-9c0a-5fb862eb4af0.jpg" width=400><br>
+<img alt="p42" src="https://user-images.githubusercontent.com/23435506/107842698-34ba8500-6dd6-11eb-9c27-298b839b0130.JPG" width=350>  <img alt="p42 marked" src="https://user-images.githubusercontent.com/23435506/107842829-3769aa00-6dd7-11eb-98c6-58a88f438d2a.jpg" width=350><br>
+<img alt="p44" src="https://user-images.githubusercontent.com/23435506/107842699-34ba8500-6dd6-11eb-91ab-77429dcf4b26.JPG" width=350>  <img alt="p44 marked" src="https://user-images.githubusercontent.com/23435506/107842830-38024080-6dd7-11eb-88ae-2516f1102f06.jpg" width=350><br>
+<img alt="p46" src="https://user-images.githubusercontent.com/23435506/107842700-35531b80-6dd6-11eb-877e-e7b905a13ca9.JPG" width=350>  <img alt="p46 marked" src="https://user-images.githubusercontent.com/23435506/107842831-389ad700-6dd7-11eb-9e9b-da93d434dacd.jpg" width=350><br>
+<img alt="p48" src="https://user-images.githubusercontent.com/23435506/107842686-2ec4a400-6dd6-11eb-8382-9eee38b467ff.JPG" width=350>  <img alt="p48 marked" src="https://user-images.githubusercontent.com/23435506/107842832-389ad700-6dd7-11eb-8d9d-eb9c5d31692d.jpg" width=350><br>
+<img alt="p50" src="https://user-images.githubusercontent.com/23435506/107842690-32582b00-6dd6-11eb-8f1f-9c9611269581.JPG" width=350>  <img alt="p50 marked" src="https://user-images.githubusercontent.com/23435506/107842833-389ad700-6dd7-11eb-8dd7-bf06ea3bc42c.jpg" width=350><br>
+<img alt="p51" src="https://user-images.githubusercontent.com/23435506/107842691-32f0c180-6dd6-11eb-9d67-fb32b54222d7.JPG" width=350>  <img alt="p51 marked" src="https://user-images.githubusercontent.com/23435506/107842834-39336d80-6dd7-11eb-92d9-856e5a7ea01c.jpg" width=350><br>
+<img alt="p52" src="https://user-images.githubusercontent.com/23435506/107842693-32f0c180-6dd6-11eb-91c2-854a9017bf4e.JPG" width=350>  <img alt="p52 marked" src="https://user-images.githubusercontent.com/23435506/107842835-39336d80-6dd7-11eb-9836-47a7529ddb50.jpg" width=350><br>
+<img alt="p53" src="https://user-images.githubusercontent.com/23435506/107842694-33895800-6dd6-11eb-8555-696435cd1844.JPG" width=350>  <img alt="p53marked" src="https://user-images.githubusercontent.com/23435506/107842836-39336d80-6dd7-11eb-9aaa-9809409c44e4.jpg" width=350><br>
+<img alt="p54" src="https://user-images.githubusercontent.com/23435506/107842695-3421ee80-6dd6-11eb-9094-6c9a553ce7d8.JPG" width=350>  <img alt="p54 marked" src="https://user-images.githubusercontent.com/23435506/107842837-39cc0400-6dd7-11eb-92b4-5ba0e11079aa.jpg" width=350><br>
+<img alt="p55" src="https://user-images.githubusercontent.com/23435506/107842696-3421ee80-6dd6-11eb-90c4-e44af3ecfc07.JPG" width=350>  <img alt="p55 marked" src="https://user-images.githubusercontent.com/23435506/107842839-39cc0400-6dd7-11eb-9c0a-5fb862eb4af0.jpg" width=350><br>
 
 </details>
 
@@ -63,4 +63,3 @@ CNN | Ilya G. Ovodov | ArXiV, 2020](https://arxiv.org/abs/2012.12412)
 - [Watch and Learn: Semi-Supervised Learning of Object Detectors from Videos | Ishan Misra et al | ArXiV, 2015](https://arxiv.org/abs/1505.05769)
 ### Miscellaneous
 - [Object Detection with Deep Learning: A Review | Zhong-Qiu Zhao et al | ArXiV, 2018](https://arxiv.org/abs/1807.05511)
-
