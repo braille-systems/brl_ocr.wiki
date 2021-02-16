@@ -2,7 +2,7 @@
 ## Азбука Луи Брайля
 Шрифт Брайля - система письма для незрячих,изобретённая в XIX веке и популярная во всём мире.
 Каждый символ кодируется комбинацией от 1 до 6 точек в ячейке 2x3; некоторые нестандартные символы (например, ноты), могут занимать два шеститочия.
-![брайлевские коды букв А, Б, В](https://user-images.githubusercontent.com/23435506/108061436-5ed7a580-7069-11eb-8e1e-f0469c396890.png)
+![брайлевские коды букв А, Б, В](https://user-images.githubusercontent.com/23435506/108077180-50938480-707d-11eb-8c6d-495e4ffa4313.png)<br>
 Буквы выкалываются на плотной бумаге металлическим грифелем через трафарет.
 
 Шрифт Брайля используется на указателях, метках к вещам (лекарства, аудиокассеты...), издаются книги по Брайлю.
@@ -75,7 +75,7 @@
 </details>
 
 <details>
-<summary>Примеры текста на различных носителях</summary>
+<summary>Примеры брайлевского текста на различных носителях</summary>
 
 ![табличка со шрифтом Брайля и звонком](https://user-images.githubusercontent.com/23435506/108074810-ab77ac80-707a-11eb-9771-b4145f6e92e2.png)
 ![табличка со шрифтом Брайля](https://user-images.githubusercontent.com/23435506/108074954-d6fa9700-707a-11eb-8976-7d1b311119c0.png)
@@ -85,12 +85,13 @@
 ![Алфавит Брайля (из дерева)](https://user-images.githubusercontent.com/23435506/108075414-630cbe80-707b-11eb-9905-b71c0e62778f.png)
 ![Кредитная карта со шрифтом Брайля](https://user-images.githubusercontent.com/23435506/108075580-964f4d80-707b-11eb-82f6-f8e5b153590f.png)
 ![Плитки Брайля](https://user-images.githubusercontent.com/23435506/77844607-9a972180-71b0-11ea-8421-1b8414d472f4.jpg)
+![Бутылка со шрифтом Брайля](https://user-images.githubusercontent.com/23435506/108077625-c566be80-707d-11eb-89a8-3e9d017b542d.png)
 
 Источники:
 - https://tiflocentre.ru/
 - https://www.mirustoys.com/
 - https://ifworlddesignguide.com/
-- https://github.com
+- https://github.com/
 </details>
 
 
