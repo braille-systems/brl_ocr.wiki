@@ -6,7 +6,7 @@
 
 Итак, стратегия следующая:
 
-1. Написать на Python алгоритм обучения детектора (RetinaNet) аналогично AngelinaReader
+1. Написать на Python алгоритм обучения детектора (RetinaNet) аналогично AngelinaReader. То есть фактически воспроизвести [train.py](https://github.com/IlyaOvodov/AngelinaReader/blob/master/model/train.py) и [validate_retinanet.py](https://github.com/IlyaOvodov/AngelinaReader/blob/master/model/validate_retinanet.py)
 1. Дополнить [AngelinaDataset](https://github.com/IlyaOvodov/AngelinaDataset) с помощью аугментации. Например, рассмотрим такое изображение:
 
    <img alt="input" src="https://github.com/braille-systems/AngelinaDataset/blob/master/books/mdd-redmi1/03.labeled.jpg" width=300>
