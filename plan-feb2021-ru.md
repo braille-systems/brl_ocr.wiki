@@ -4,12 +4,16 @@
 либо включить AngelinaReader как подмодуль (второе менее желательно, т. к. хочется больше гибкости).
 1. Дополнить AngelinaDataset с помощью аугментации:
    - Поворот в плоскости картинки ( с помощью `cv2.warpAffine`)
-      <img alt="rotated" src="https://user-images.githubusercontent.com/23435506/108744977-a10e5480-754b-11eb-9ca5-4235e06d1366.jpg" width=300>
+
+     <img alt="rotated" src="https://user-images.githubusercontent.com/23435506/108744977-a10e5480-754b-11eb-9ca5-4235e06d1366.jpg" width=300>
    - Перспективные искажения (`cv2.warpPerspective`)
+
       <img alt="warped" src="https://user-images.githubusercontent.com/23435506/108744981-a1a6eb00-754b-11eb-8c86-ba6e02003ad9.jpg" width=300>
    - Изменения яркости (но с этим надо быть осторожным, при разном освещении могут быть разные положения теней, если тени не менять, можно научить сеть чему-то неправильному).
+
       <img alt="bright" src="https://user-images.githubusercontent.com/23435506/108744974-9fdd2780-754b-11eb-8e62-4152ecc56b62.jpg" width=300>
    - Комбинация вышеперечисленных преобразований
+
       <img alt="combined" src="https://user-images.githubusercontent.com/23435506/108744975-a10e5480-754b-11eb-9d19-c7199b9de997.jpg" width=300>
    - Под вопросом: сдвиги вправо/влево и вверх/вниз, прочие аффинные преобразования (сжатие, растяжение); локальные изменения яркости; зум (обрабатывать только часть картинки).	  
 
