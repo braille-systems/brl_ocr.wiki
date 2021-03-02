@@ -7,7 +7,7 @@
 Итак, стратегия следующая:
 
 1. Написать на Python алгоритм обучения детектора (RetinaNet) аналогично AngelinaReader. То есть фактически воспроизвести [train.py](https://github.com/IlyaOvodov/AngelinaReader/blob/master/model/train.py) и [validate_retinanet.py](https://github.com/IlyaOvodov/AngelinaReader/blob/master/model/validate_retinanet.py)
-1. Дополнить [AngelinaDataset](https://github.com/IlyaOvodov/AngelinaDataset) с помощью аугментации, чтобы улучшить качество распознавания при искажениях фото. Иначе говоря, взять имеющиеся "хорошие", не искажённые размеченные данные, и добавить разные их модификации (имитируя возможные реальные искажения), увеличив размер датасета. Например, рассмотрим такое изображение:
+1. Дополнить [AngelinaDataset](https://github.com/IlyaOvodov/AngelinaDataset) с помощью аугментации, чтобы улучшить качество распознавания при искажениях фото. Иначе говоря, взять имеющиеся в этом датасете "хорошие", не искажённые размеченные данные, и добавить разные их модификации (имитируя возможные реальные искажения), увеличив размер датасета. Например, рассмотрим такое изображение:
 
    <img alt="input" src="https://github.com/braille-systems/AngelinaDataset/blob/master/books/mdd-redmi1/03.labeled.jpg" width=300>
 
