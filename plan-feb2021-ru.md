@@ -51,3 +51,9 @@
    Не размечая их, попробовать описанную в предыдущем шаге технику semi-supervised data mining.
 
 1. Сделать 10-20 размеченных фотографий табличек Брайля, после чего сравнить на них качество распознавания при использовании Semi-Supervised Learning и без него.
+
+Примеры табличек:
+
+<img alt="plate with Braille text" src="https://user-images.githubusercontent.com/23435506/109669707-6d52b080-7b83-11eb-8742-95c2bdf18a3b.JPG" width=300>  <img alt="plate with Braille text" src="https://user-images.githubusercontent.com/23435506/109669720-70e63780-7b83-11eb-9328-b5daa0a1b93a.JPG" width=300>
+
+
