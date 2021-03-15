@@ -51,6 +51,7 @@ There are few mistakes but in general the result reflects the true mapping.
 ### Braille OCR
 - [Optical Braille Recognition Using Object Detection
 CNN | Ilya G. Ovodov | ArXiV, 2020](https://arxiv.org/abs/2012.12412)
+- [Optical Braille Recognition Based on Semantic Segmentation Network with Auxiliary Learning Strategy | Xiandong Wang et al | ResearchGate, 2020](https://www.researchgate.net/publication/343270074_Optical_Braille_Recognition_Based_on_Semantic_Segmentation_Network_with_Auxiliary_Learning_Strategy) (the same people that made DSBI)
 - [Smart OCR for Visually Challenged People| Devarsh Bhupatkar et al | SemanticScholar, 2019](https://www.semanticscholar.org/paper/Smart-OCR-for-Visually-Challenged-People-Bhupatkar-Desai/edadddd5a1dfbab56781bae1f0de09868bfba58e)
 - [DSBI: Double-Sided Braille Image Dataset and Algorithm Evaluation for Braille Dots Detection | Renqiang Li et al | ArXiV, 2018](https://arxiv.org/abs/1811.10893)
 - [A Novel and Efficient Algorithm to Recognize Any Universally Accepted Braille Characters: A Case with Kannada Language | C.N. Ravi Kumar | IEEEXplore, 2014](https://ieeexplore.ieee.org/document/6754891)
